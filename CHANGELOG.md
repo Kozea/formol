@@ -1,3 +1,7 @@
+### [6.0.5](https://github.com/Kozea/formol/compare/v6.0.4...v6.0.5)
+
+- Update minimatch (security fix)
+
 ### [6.0.4](https://github.com/Kozea/formol/compare/v6.0.3...v6.0.4)
 
 - Update follow-redirects (security fix)
