@@ -1,3 +1,8 @@
+### [6.0.6](https://github.com/Kozea/formol/compare/v6.0.5...v6.0.6)
+
+- Update terser (security fix)
+- Update dependencies
+
 ### [6.0.5](https://github.com/Kozea/formol/compare/v6.0.4...v6.0.5)
 
 - Update minimatch (security fix)
